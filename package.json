@@ -1,0 +1,38 @@
+{
+  "name": "tui-demos",
+  "version": "1.0.0",
+  "description": "Eleven small terminal apps built with vercel-labs/tui: a gallery of components, canvas effects, games, a local Ollama chat and a fractal explorer.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node demos/menu.ts",
+    "demo": "node demos/menu.ts",
+    "menu": "node demos/menu.ts",
+    "snapshot": "node scripts/snapshot.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && SNAP_QUIET=1 node scripts/snapshot.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "Apache-2.0",
+  "type": "module",
+  "dependencies": {
+    "tui": "^0.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "scriptc": "^0.5.2",
+    "typescript": "^7.0.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/The-Focus-AI/tui-demos.git"
+  },
+  "homepage": "https://github.com/The-Focus-AI/tui-demos",
+  "bugs": {
+    "url": "https://github.com/The-Focus-AI/tui-demos/issues"
+  }
+}

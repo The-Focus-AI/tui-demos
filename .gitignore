@@ -1,0 +1,20 @@
+# dependencies
+node_modules/
+
+# the upstream tui clone kept for reference (the npm package is what runs)
+tui/
+
+# generated screens
+snapshots/
+docs/*.ppm
+
+# local settings and secrets
+.env
+.env.*
+.vscode/
+.idea/
+
+# noise
+*.log
+.DS_Store
+coverage/
