@@ -1,5 +1,7 @@
 # tui demos
 
+[![check](https://github.com/The-Focus-AI/tui-demos/actions/workflows/check.yml/badge.svg)](https://github.com/The-Focus-AI/tui-demos/actions/workflows/check.yml)
+
 Eleven small terminal apps built with [tui](https://github.com/vercel-labs/tui), a TypeScript
 terminal library that draws from a `view` function, handles keys, paste, the mouse and Unicode
 widths, and compiles to native with [scriptc](https://www.npmjs.com/package/scriptc).
